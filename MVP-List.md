@@ -19,5 +19,5 @@ Farcebook is a social media application that is a clone of the popular Facebook 
 
 # Bonus
 
-## * Likes
+## Likes
 
