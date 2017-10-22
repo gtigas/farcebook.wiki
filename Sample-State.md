@@ -9,7 +9,8 @@
         body: 'What a day',
         author_id: 14,
         likes: 1,
-        comment_ids: [2]
+        comment_ids: [2],
+        liked_by_user_ids: [7],
         current_user_likes: false
       },
       2: {
@@ -17,7 +18,8 @@
         body: "I love JavaScript!",
         author_id: 14,
         likes: 0,
-        comment_ids: [4]
+        liked_by_user_ids: [],
+        comment_ids: [4],
         current_user_likes: true
       },
       3: {
@@ -25,7 +27,8 @@
         body: "i am very hungry rn",
         author_id: 7,
         likes: 0,
-        comment_ids: [1,3]
+        liked_by_user_ids: [],
+        comment_ids: [1,3],
         current_user_likes: true
       }
 
@@ -97,21 +100,18 @@
         notification_type: 'FriendReq'
       }
     },
-    likes: {
+    friend_requests: {
       1: {
         id: 1,
-        post_id: 1,
-        liker_id: 7
+        requester_id: 3
       },
       2: {
         id: 2,
-        post_id: 1,
-        liker_id: 4
+        request_id 7
       },
       3: {
         id: 3,
-        post_id: 2,
-        liker_id: 14
+        requester_id 10
       }
     }
   },
@@ -124,11 +124,13 @@
     postForm: ["Post body cannot be blank"],
   },
   session: {
-    id: 87,
-    full_name: "Donald Duck",
-    friend_ids: [1,6,18,22,47],
-    friend_request_ids: [2,8,12],
-    img_url "https://upload.wikimedia.org/wikipedia/en/thumb/b/b4/Donald_Duck.svg/618px-Donald_Duck.svg.png"
+    currentUser: {    
+      id: 87,
+      full_name: "Donald Duck",
+      friend_ids: [1,6,18,22,47],
+      friend_request_ids: [2,8,12],
+      img_url: "https://upload.wikimedia.org/wikipedia/en/thumb/b/b4/Donald_Duck.svg/618px-Donald_Duck.svg.png"
+    }
   }
 }
 ```
