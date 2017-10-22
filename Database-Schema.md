@@ -36,6 +36,7 @@
 |   id  |integer  | not null, primary key |
 | body | string | not null |
 | author_id | integer | not null, indexed, foreign key (Users)|
+| receiver_id | integer | optional post on other users wall, foreign key (Users)|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -45,6 +46,7 @@
 | ------------- |:-------------:| -----:|
 |   id  |integer  | not null, primary key |
 | body | string | not null |
+| post_id | integer | not null, indexed, foreign key (Posts)|
 | author_id | integer | not null, indexed, foreign key (Users)|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
