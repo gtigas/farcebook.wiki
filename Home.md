@@ -20,17 +20,13 @@ and sufficient CSS styling:
 
 ## Design Docs
 
-* [View Wireframes][wireframes]
-* [React Components][components]
-* [API endpoints][api-endpoints]
-* [DB schema][schema]
-* [Sample State][sample-state]
+* [View Wireframes](https://github.com/gtigas/farcebook/wiki/Wireframes)
+* [React Components](https://github.com/gtigas/farcebook/wiki/Component-Hierarchy)
+* [API endpoints](https://github.com/gtigas/farcebook/wiki/Routes)
+* [DB schema](https://github.com/gtigas/farcebook/wiki/Database-Schema)
+* [Sample State](https://github.com/gtigas/farcebook/wiki/Sample-State)
 
-[wireframes]: wireframes.md
-[components]: hierarchy.md
-[sample-state]: state.md
-[api-endpoints]: routes.md
-[schema]: schema.md
+
 ## Implementation Timeline
 
 ### Phase 1: Backend Setup and Front End User Authentication (1 Day)
