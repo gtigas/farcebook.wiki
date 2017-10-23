@@ -33,13 +33,13 @@ and sufficient CSS styling:
 **Objective:**  Functioning rails project with front-end authentication
 
 ### Phase 2: Profile Pages (1 Day)
-**Objective:** Users are able to view and edit current user profile page. Profiles have a working about page with information about them.   
+**Objective:** Users are able to view and edit their user profile page. Profiles have a working about page with information about them.   
 
 ### Phase 3: Friendships (Friend Requests) (1 Day)
-**Objective:** Users are able to send, accept, reject friend requests, view friend pages. Profiles have list of accepted friends.
+**Objective:** Users are able to send, accept, and reject friend requests. Profiles have list of accepted friends.
 
 ### Phase 4: Posts (2 Days)
-**Objective:** Users are able post on own profile page and on a friends profile page. Users can edit their own posts. Profiles show index of own posts and directed posts by friends.
+**Objective:** Users are able post on their own profile page and on a friends profile page. Users can edit their own posts. Profiles show index of own posts and directed posts by friends.
 
 ### Phase 5: Comments (1 Days)
 **Objective:** Users are able to comment on posts. Users can delete their own comments.
