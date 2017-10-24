@@ -37,19 +37,22 @@
       4: {
         id: 4,
         full_name: 'John Smith',
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
+        post_ids: [...]
       },
 
       7: {
         id: 7,
         full_name: 'Glenn Tigas',
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
+        post_ids: [...]
       },
 
       14: {
         id: 14,
         full_name: 'Mickey Mouse',
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
+        post_ids: [...]
       }
 
     },
