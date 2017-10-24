@@ -48,6 +48,7 @@
 | body | string | not null |
 | post_id | integer | not null, indexed, foreign key (Posts)|
 | author_id | integer | not null, indexed, foreign key (Users)|
+| parent_comment_id | integer | optional, foreign key (comments), nested comments|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
