@@ -31,7 +31,6 @@
 
 ### posts
 + `GET /api/posts` - returns relevant posts (includes comments)
-+ `GET /api/posts/:id` - returns post
 + `POST /api/posts` - creates a post
 + `PATCH /api/posts/:id` - edit a post
 + `DELETE /api/posts/:id` - remove a post
@@ -43,9 +42,9 @@
 
 ### likes
 + `POST /api/posts/:id/like` - like a post
-+ `DELETE /api/posts/:id/like` - unlike a post
++ `DELETE /api/posts/:id/unlike` - unlike a post
 + `POST /api/comments/:id/like` - like a comment
-+ `DELETE /api/comments/:id/like` - unlike a comment
++ `DELETE /api/comments/:id/unlike` - unlike a comment
 
 ### notifications
 + `GET /api/notifications` - returns current users notifications (both read/unread)
