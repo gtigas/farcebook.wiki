@@ -13,6 +13,9 @@
 
 ## API Endpoints
 
+### feed
++ `GET /api/feed` - returns current users friends and their posts/comments (as well as own posts)
+
 ### users
 + `GET /api/users` - returns users based on filters given
 + `GET /api/users/:id` - returns all users information (relevant to user id)
@@ -25,9 +28,9 @@
 
 ### friendships
 + `GET /api/friendships` - returns current users friend requests
-+ `POST /api/users/:id/add_friend` - add a new friend request
-+ `PATCH /api/friendships/:id` - accept friend request
-+ `DELETE /api/friendships/:id` - delete friend/friend request
++ `POST /api/users/:id/add_friend#request_friendship` - add a new friend request
++ `PATCH /api/users/:id/accept_request#accept_friendship` - accept friend request
++ `DELETE /api/users/:id/reject_request#reject_friendship` - delete friend request
 
 ### posts
 + `GET /api/posts` - returns relevant posts (includes comments)
